@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  admin-app:
+    build: ./admin-app
+    ports:
+      - "8001:8000"
+
+  customer-app:
+    build: ./customer-app
+    ports:
+      - "8002:8000"
